@@ -1,6 +1,6 @@
 public class main {
     public static void main(String[]args){
-        System.out.println("Welcome to my Java project");
+        System.out.println("Welcome to my Java project my name is zina");
     }
 }
 
